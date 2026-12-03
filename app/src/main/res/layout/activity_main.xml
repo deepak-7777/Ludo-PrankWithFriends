@@ -1,0 +1,351 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/home_bg"
+    android:paddingStart="14dp"
+    android:paddingEnd="14dp">
+
+    <!-- Profile and coins -->
+    <LinearLayout
+        android:id="@+id/profileBar"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="58dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <ImageView
+            android:id="@+id/imgProfile"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:contentDescription="Profile"
+            android:background="@drawable/bg_avatar"
+            android:padding="3dp"
+            android:scaleType="centerCrop" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="9dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/txtGuestName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Guest User"
+                android:textColor="#FFFFFF"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <LinearLayout
+                android:layout_width="100dp"
+                android:layout_height="22dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:id="@+id/imgLevel"
+                    android:layout_width="23dp"
+                    android:layout_height="23dp"
+                    android:contentDescription="Level"
+                    android:src="@drawable/star_gold" />
+
+                <ProgressBar
+                    android:id="@+id/profileProgress"
+                    style="?android:attr/progressBarStyleHorizontal"
+                    android:layout_width="0dp"
+                    android:layout_height="7dp"
+                    android:layout_weight="1"
+                    android:max="100"
+                    android:progress="25"
+                    android:progressTint="#FFD54F"
+                    android:progressBackgroundTint="#16305D" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/btnCoins"
+            android:layout_width="92dp"
+            android:layout_height="38dp"
+            android:background="@drawable/bg_coin_bar"
+            android:gravity="center"
+            android:orientation="horizontal"
+            android:padding="3dp">
+
+            <ImageView
+                android:id="@+id/imgCoin"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:scaleType="centerInside"
+                android:contentDescription="Coins"
+                android:src="@drawable/jem_icon" />
+
+            <TextView
+                android:id="@+id/txtCoins"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="0"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/btnAddCoins"
+                android:layout_width="25dp"
+                android:layout_height="match_parent"
+                android:background="@drawable/bg_gold_button"
+                android:gravity="center"
+                android:text="+"
+                android:textColor="#783900"
+                android:textSize="22sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Themes -->
+    <LinearLayout
+        android:id="@+id/btnThemes"
+        android:layout_width="82dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:gravity="center"
+        android:orientation="vertical"
+        app:layout_constraintTop_toBottomOf="@id/profileBar"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <ImageView
+            android:id="@+id/imgThemes"
+            android:layout_width="58dp"
+            android:layout_height="60dp"
+            android:contentDescription="Themes"
+            android:src="@drawable/theme_cart"
+            android:scaleType="fitCenter" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="THEMES"
+            android:textColor="#FFFFFF"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <!-- Game cards area -->
+    <LinearLayout
+        android:id="@+id/gameGrid"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:orientation="vertical"
+        app:layout_constraintTop_toBottomOf="@id/btnThemes"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/bottomButtons"
+        app:layout_constraintVertical_bias="0.0">
+
+        <!-- First row -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <!-- Computer -->
+            <LinearLayout
+                android:id="@+id/btnComputer"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_margin="5dp"
+                android:background="@drawable/bg_card_computer"
+                android:elevation="4dp"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:padding="7dp">
+
+                <ImageView
+                    android:id="@+id/imgComputer"
+                    android:layout_width="match_parent"
+                    android:layout_height="150dp"
+                    android:layout_margin="4dp"
+                    android:src="@drawable/computer"
+                    android:contentDescription="Computer game"
+                    android:scaleType="fitCenter" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="44dp"
+                    android:background="@drawable/bg_green_button"
+                    android:gravity="center"
+                    android:text="Computer"
+                    android:textColor="#FFFFFF"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <!-- Local -->
+            <LinearLayout
+                android:id="@+id/btnLocal"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_margin="5dp"
+                android:background="@drawable/bg_card_local"
+                android:elevation="4dp"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:padding="7dp">
+
+                <ImageView
+                    android:id="@+id/imgLocal"
+                    android:layout_width="match_parent"
+                    android:layout_height="150dp"
+                    android:layout_margin="4dp"
+                    android:src="@drawable/locally"
+                    android:contentDescription="Local multiplayer"
+                    android:scaleType="fitCenter" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="44dp"
+                    android:background="@drawable/bg_orange_button"
+                    android:gravity="center"
+                    android:text="Local"
+                    android:textColor="#FFFFFF"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Second row -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <!-- Snake and Ladder -->
+            <LinearLayout
+                android:id="@+id/btnPrankGame"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_margin="5dp"
+                android:background="@drawable/bg_card_computer"
+                android:elevation="4dp"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:padding="7dp">
+
+                <ImageView
+                    android:id="@+id/imgPrankGame"
+                    android:layout_width="match_parent"
+                    android:layout_height="150dp"
+                    android:layout_margin="4dp"
+                    android:src="@drawable/prank_with_friends"
+                    android:contentDescription="Prank Withs Friends"
+                    android:scaleType="fitCenter" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="44dp"
+                    android:background="@drawable/bg_pink_button"
+                    android:gravity="center"
+                    android:text="Prank Withs Friends"
+                    android:textColor="#FFFFFF"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:maxLines="1"
+                    android:ellipsize="end" />
+            </LinearLayout>
+
+            <!-- Continue Game -->
+            <LinearLayout
+                android:id="@+id/btnSnakeLadder"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_margin="5dp"
+                android:background="@drawable/bg_card_local"
+                android:elevation="4dp"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:padding="7dp">
+
+                <ImageView
+                    android:id="@+id/imgSnakeLadder"
+                    android:layout_width="match_parent"
+                    android:layout_height="150dp"
+                    android:layout_margin="4dp"
+                    android:src="@drawable/snake_ladders"
+                    android:contentDescription="Snake and ladder"
+                    android:scaleType="fitCenter" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="44dp"
+                    android:background="@drawable/bg_purple_button"
+                    android:gravity="center"
+                    android:text="Snake &amp; Ladder"
+                    android:textColor="#FFFFFF"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:maxLines="1"
+                    android:ellipsize="end" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Bottom buttons -->
+    <LinearLayout
+        android:id="@+id/bottomButtons"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="36dp"
+        android:gravity="center"
+        android:orientation="horizontal"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <ImageView
+            android:id="@+id/btnRate"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_weight="1"
+            android:padding="5dp"
+            android:contentDescription="Rate"
+            android:scaleType="fitCenter"
+            android:src="@drawable/star_gold" />
+
+        <ImageView
+            android:id="@+id/btnShare"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_weight="1"
+            android:padding="5dp"
+            android:contentDescription="Share"
+            android:scaleType="fitCenter"
+            android:src="@drawable/share_icon" />
+
+        <ImageView
+            android:id="@+id/imgSettings"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_weight="1"
+            android:padding="5dp"
+            android:contentDescription="Settings"
+            android:scaleType="fitCenter"
+            android:src="@drawable/settings_icon" />
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
