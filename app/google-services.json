@@ -1,0 +1,80 @@
+{
+  "project_info": {
+    "project_number": "748870250734",
+    "firebase_url": "https://ludo-prank-8dc66-default-rtdb.firebaseio.com",
+    "project_id": "ludo-prank-8dc66",
+    "storage_bucket": "ludo-prank-8dc66.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:748870250734:android:7a6a23ed2607196302c3ff",
+        "android_client_info": {
+          "package_name": "com.deepakdk.ludomaster"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "748870250734-1f43l0pqienj00r6m61s5gu6l8i4abo1.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.deepakdk.ludomaster",
+            "certificate_hash": "8e4aa0da51888d06a32a0445bc33cff48507ae69"
+          }
+        },
+        {
+          "client_id": "748870250734-7unac6aocdlgg1vi5l1g68ibh8nsj6f4.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.deepakdk.ludomaster",
+            "certificate_hash": "22a523cbef508e5414c3a37e61850d3f9f6281ec"
+          }
+        },
+        {
+          "client_id": "748870250734-hvioarggacd10u7hsp7kbaq1lhkk81jh.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.deepakdk.ludomaster",
+            "certificate_hash": "f0f2e074bb92ab4ac69cb27a0fbe9dc1048dfb24"
+          }
+        },
+        {
+          "client_id": "748870250734-qc7lkt9489vmlsjvhghm2flqqo04hu92.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.deepakdk.ludomaster",
+            "certificate_hash": "55d9c5ea7850cc21a557163684aad66be873d455"
+          }
+        },
+        {
+          "client_id": "748870250734-u2at22dq0u1mu65ufd0k80stfrpb9kd5.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.deepakdk.ludomaster",
+            "certificate_hash": "ab6d77d81716aa8d2d9fa93c2bd1ef02eb3ef345"
+          }
+        },
+        {
+          "client_id": "748870250734-dv5he6m26tgob0ie44repqh25qoccnsg.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB99wQ-be3n-efGMPnpBgqOEFCiVCpDw5g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "748870250734-dv5he6m26tgob0ie44repqh25qoccnsg.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
