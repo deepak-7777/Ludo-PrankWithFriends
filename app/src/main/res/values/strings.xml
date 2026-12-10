@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Ludo : Prank With Friends</string>
+    <string name="default_web_client_id">748870250734-dv5he6m26tgob0ie44repqh25qoccnsg.apps.googleusercontent.com</string>
+
+    <string-array name="dice_block_times">
+        <item>5</item>
+        <item>10</item>
+        <item>15</item>
+        <item>20</item>
+    </string-array>
+
+</resources>
