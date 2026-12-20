@@ -83,7 +83,6 @@
   <img src="demo/home.jpeg" width="180" alt="Home Screen" />
   <img src="demo/profile.jpeg" width="180" alt="Profile Screen" />
   <img src="demo/avatar.jpeg" width="180" alt="Avatar Customization" />
-  <img src="demo/game_mode.jpeg" width="180" alt="Game Modes" />
   <img src="demo/game_screen.jpeg" width="180" alt="Game Screen" />
 </p>
 
