@@ -80,9 +80,11 @@
 ## 📸 Screenshots
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/5f98cfae-a25f-4422-af11-343de16f6130" width="200" />
-  <img src="https://github.com/user-attachments/assets/e7ee3281-c5f5-4c12-b6b0-aa56a80a5721" width="200" />
-  <img src="https://github.com/user-attachments/assets/87b67368-d7d7-4f0a-9913-ac2135d86882" width="200" />
+  <img src="demo/home.jpeg" width="180" alt="Home Screen" />
+  <img src="demo/profile.jpeg" width="180" alt="Profile Screen" />
+  <img src="demo/avatar.jpeg" width="180" alt="Avatar Customization" />
+  <img src="demo/game_mode.jpeg" width="180" alt="Game Modes" />
+  <img src="demo/game_screen.jpeg" width="180" alt="Game Screen" />
 </p>
 
 ---
