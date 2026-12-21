@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingStart="22dp"
+    android:paddingEnd="22dp"
+    android:id="@+id/dailyRewardRoot"
+    android:clipChildren="false"
+    android:clipToPadding="false">
+
+    <!-- Main Dialog Border -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:layout_marginBottom="4dp"
+        android:background="@drawable/bg_settings_dialog"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:paddingStart="22dp"
+        android:paddingEnd="22dp"
+        android:paddingTop="42dp"
+        android:paddingBottom="24dp">
+
+        <!-- Title -->
+        <TextView
+            android:id="@+id/txtRewardTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Daily Reward"
+            android:textColor="#FFD52A"
+            android:textSize="27sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:shadowColor="#8A3B00"
+            android:shadowDx="2"
+            android:shadowDy="3"
+            android:shadowRadius="3" />
+
+        <!-- Gem Icon -->
+        <ImageView
+            android:id="@+id/imgRewardGem"
+            android:layout_width="115dp"
+            android:layout_height="115dp"
+            android:layout_marginTop="12dp"
+            android:src="@drawable/jem_icon"
+            android:scaleType="fitCenter"
+            android:contentDescription="Gem Reward" />
+
+        <!-- Reward Amount -->
+        <TextView
+            android:id="@+id/txtRewardAmount"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="+5 Gems"
+            android:textColor="#FFFFFF"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:shadowColor="#0066FF"
+            android:shadowDx="2"
+            android:shadowDy="3"
+            android:shadowRadius="5" />
+
+        <!-- Reward Message -->
+        <TextView
+            android:id="@+id/txtRewardMessage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="20dp"
+            android:gravity="center"
+            android:text="Collect your daily reward\nand get 5 free gems!"
+            android:textColor="#FFFFFF"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:lineSpacingExtra="3dp" />
+
+        <!-- OK Button -->
+        <TextView
+            android:id="@+id/btnRewardOk"
+            android:layout_width="155dp"
+            android:layout_height="48dp"
+            android:background="@drawable/bg_reward_ok_button"
+            android:gravity="center"
+            android:text="CLAIM"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+    <!-- Close Button Outside Border -->
+    <ImageButton
+        android:id="@+id/btnCloseReward"
+        android:layout_width="42dp"
+        android:layout_height="42dp"
+        android:layout_gravity="end|top"
+        android:background="@drawable/bg_orange_button"
+        android:clickable="true"
+        android:focusable="true"
+        android:contentDescription="Close Daily Reward"
+        android:padding="7dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/ic_close" />
+
+</FrameLayout>

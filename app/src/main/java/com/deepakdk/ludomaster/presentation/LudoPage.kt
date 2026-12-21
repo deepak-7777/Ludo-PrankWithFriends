@@ -1470,7 +1470,7 @@ class LudoPage : AppCompatActivity() {
             pawn.animate()
                 .x(position.first)
                 .y(position.second)
-                .setDuration(80L)
+                .setDuration(95L)
                 .withEndAction {
                     if (isGameOver) return@withEndAction
 
