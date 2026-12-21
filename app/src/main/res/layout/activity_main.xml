@@ -115,29 +115,29 @@
     <!-- Themes -->
     <LinearLayout
         android:id="@+id/btnThemes"
-        android:layout_width="82dp"
+        android:layout_width="100dp"
         android:layout_height="wrap_content"
         android:layout_marginTop="6dp"
         android:gravity="center"
-        android:orientation="vertical"
+        android:orientation="horizontal"
         app:layout_constraintTop_toBottomOf="@id/profileBar"
         app:layout_constraintEnd_toEndOf="parent">
 
         <ImageView
+            android:id="@+id/dailyrewards"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:contentDescription="Rewards"
+            android:src="@drawable/reward_box"
+            android:scaleType="fitCenter" />
+
+        <ImageView
             android:id="@+id/imgThemes"
             android:layout_width="58dp"
-            android:layout_height="60dp"
+            android:layout_height="62dp"
             android:contentDescription="Themes"
             android:src="@drawable/theme_cart"
             android:scaleType="fitCenter" />
-
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="THEMES"
-            android:textColor="#FFFFFF"
-            android:textSize="12sp"
-            android:textStyle="bold" />
     </LinearLayout>
 
     <!-- Game cards area -->
