@@ -496,7 +496,7 @@ class LudoCompPage : AppCompatActivity() {
         diceView.animate()
             .translationY(-liftHeight)
             .rotation(-5f)
-            .setDuration(80L)
+            .setDuration(100L)
             .setInterpolator(
                 android.view.animation.DecelerateInterpolator()
             )
@@ -996,7 +996,7 @@ class LudoCompPage : AppCompatActivity() {
             pawn.animate()
                 .x(target.first)
                 .y(target.second)
-                .setDuration(150L)
+                .setDuration(180L)
                 .withEndAction {
                     if (!isGameOver) {
                         handleCapture(player, index) {
@@ -1057,7 +1057,7 @@ class LudoCompPage : AppCompatActivity() {
             pawn.animate()
                 .x(target.first)
                 .y(target.second)
-                .setDuration(80L)
+                .setDuration(95L)
                 .withEndAction {
                     if (playerPositions[index] < targetPosition) {
                         handler.postDelayed({ step() }, 15L)
