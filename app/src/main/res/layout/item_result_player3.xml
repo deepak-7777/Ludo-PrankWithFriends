@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/rowPlayer3"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="8dp"
+    android:minHeight="76dp"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:padding="10dp"
+    android:background="@drawable/bg_result_row">
+
+
+    <ImageView
+        android:id="@+id/crownPlayer3"
+        android:layout_width="52dp"
+        android:layout_height="52dp"
+        android:layout_marginEnd="0dp"
+        android:contentDescription="Crown placeholder"
+        android:scaleType="fitCenter"
+        android:src="@drawable/king3"
+        android:visibility="invisible" />
+
+
+    <ImageView
+        android:id="@+id/iconPlayer3"
+        android:layout_width="42dp"
+        android:layout_height="42dp"
+        android:contentDescription="Player pawn"
+        android:scaleType="fitCenter"
+        android:src="@drawable/pawn_green" />
+
+    <TextView
+        android:id="@+id/txtPlayer3"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="18dp"
+        android:layout_weight="1"
+        android:text="Player 3"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/statusPlayer3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Loser"
+        android:textColor="#FF624D"
+        android:textSize="15sp"
+        android:textStyle="bold" />
+
+</LinearLayout>
